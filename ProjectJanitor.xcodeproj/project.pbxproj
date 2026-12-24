@@ -1,0 +1,70 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* ProjectJanitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* ProjectJanitorApp.swift */; };
+		A00000000000000000000002 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* Project.swift */; };
+		A00000000000000000000003 /* ProjectStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* ProjectStore.swift */; };
+		A00000000000000000000004 /* StorageScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* StorageScanner.swift */; };
+		A00000000000000000000005 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* ContentView.swift */; };
+		A00000000000000000000006 /* CleanerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000016 /* CleanerView.swift */; };
+		A00000000000000000000007 /* SourceScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000017 /* SourceScanner.swift */; };
+		A00000000000000000000008 /* ProjectFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000018 /* ProjectFiles.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000011 /* ProjectJanitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectJanitorApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 /* ProjectStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectStore.swift; sourceTree = "<group>"; };
+		A00000000000000000000014 /* StorageScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageScanner.swift; sourceTree = "<group>"; };
+		A00000000000000000000015 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00000000000000000000016 /* CleanerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanerView.swift; sourceTree = "<group>"; };
+		A00000000000000000000017 /* SourceScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceScanner.swift; sourceTree = "<group>"; };
+		A00000000000000000000018 /* ProjectFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectFiles.swift; sourceTree = "<group>"; };
+		A00000000000000000000021 /* Code Atlas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Code Atlas.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000031 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000041 = {isa = PBXGroup; children = (A00000000000000000000042 /* ProjectJanitor */, A00000000000000000000043 /* Products */); sourceTree = "<group>"; };
+		A00000000000000000000042 /* ProjectJanitor */ = {isa = PBXGroup; children = (A00000000000000000000011 /* ProjectJanitorApp.swift */, A00000000000000000000012 /* Project.swift */, A00000000000000000000013 /* ProjectStore.swift */, A00000000000000000000014 /* StorageScanner.swift */, A00000000000000000000017 /* SourceScanner.swift */, A00000000000000000000015 /* ContentView.swift */, A00000000000000000000018 /* ProjectFiles.swift */, A00000000000000000000016 /* CleanerView.swift */); path = ProjectJanitor; sourceTree = "<group>"; };
+		A00000000000000000000043 /* Products */ = {isa = PBXGroup; children = (A00000000000000000000021 /* Code Atlas.app */); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000051 /* ProjectJanitor */ = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000061 /* Build configuration list for PBXNativeTarget "ProjectJanitor" */; buildPhases = (A00000000000000000000032 /* Sources */, A00000000000000000000031 /* Frameworks */, A00000000000000000000033 /* Resources */); buildRules = (); dependencies = (); name = ProjectJanitor; productName = "Code Atlas"; productReference = A00000000000000000000021 /* Code Atlas.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000071 /* Project object */ = {isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = { A00000000000000000000051 = { CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = A00000000000000000000062 /* Build configuration list for PBXProject "ProjectJanitor" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = A00000000000000000000041; productRefGroup = A00000000000000000000043 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000051 /* ProjectJanitor */); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000033 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000032 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001 /* ProjectJanitorApp.swift in Sources */, A00000000000000000000002 /* Project.swift in Sources */, A00000000000000000000003 /* ProjectStore.swift in Sources */, A00000000000000000000004 /* StorageScanner.swift in Sources */, A00000000000000000000007 /* SourceScanner.swift in Sources */, A00000000000000000000005 /* ContentView.swift in Sources */, A00000000000000000000008 /* ProjectFiles.swift in Sources */, A00000000000000000000006 /* CleanerView.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000081 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; name = Debug; };
+		A00000000000000000000082 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; name = Release; };
+		A00000000000000000000083 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = ""; CODE_SIGN_STYLE = Automatic; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Code Atlas"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MACOSX_DEPLOYMENT_TARGET = 14.0; MARKETING_VERSION = 0.2; PRODUCT_BUNDLE_IDENTIFIER = com.local.ProjectJanitor; PRODUCT_NAME = "Code Atlas"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_STRICT_CONCURRENCY = complete; }; name = Debug; };
+		A00000000000000000000084 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = ""; CODE_SIGN_STYLE = Automatic; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Code Atlas"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MACOSX_DEPLOYMENT_TARGET = 14.0; MARKETING_VERSION = 0.2; PRODUCT_BUNDLE_IDENTIFIER = com.local.ProjectJanitor; PRODUCT_NAME = "Code Atlas"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_STRICT_CONCURRENCY = complete; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000061 /* Build configuration list for PBXNativeTarget "ProjectJanitor" */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000083 /* Debug */, A00000000000000000000084 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000062 /* Build configuration list for PBXProject "ProjectJanitor" */ = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000081 /* Debug */, A00000000000000000000082 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000071 /* Project object */;
+}
